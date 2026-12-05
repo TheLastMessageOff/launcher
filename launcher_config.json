@@ -1,5 +1,5 @@
 {
-  "launcherVersion": "0.3.0",
+  "launcherVersion": "0.4.0",
   "launcherRepo": "TheLastMessageOff/launcher",
   "serverUrl": "https://seerah-patreon-api.onrender.com",
   "newsUrl": "https://seerah-patreon-api.onrender.com/v1/devlogs?limit=8",
@@ -39,22 +39,46 @@
       "icon": "assets/icons/tlm.webp",
       "background": "assets/bg/tlm.jpg",
       "access": "members",
-      "accessLabel": "Build 0.1 for Explorer and Companion members",
-      "tagline": "Open-world RPG in 7th-century Makkah. Explore the city, ride across the desert and live the first days of Islam.",
+      "accessLabel": {
+        "en": "Build 0.1 for Explorer and Companion members",
+        "fr": "Build 0.1 pour les membres Explorer et Companion",
+        "ar": "النسخة 0.1 لأعضاء Explorer وCompanion"
+      },
+      "tagline": {
+        "en": "Open-world RPG in 7th-century Makkah. Explore the city, ride across the desert and live the first days of Islam.",
+        "fr": "RPG en monde ouvert dans la Mecque du VIIe siècle. Explore la ville, traverse le désert à cheval et vis les premiers jours de l'islam.",
+        "ar": "لعبة تقمّص أدوار في عالم مفتوح بمكة في القرن السابع. استكشف المدينة، واعبر الصحراء على ظهر الخيل، وعِش الأيام الأولى للإسلام."
+      },
       "action": {
         "type": "editions",
         "editions": [
           {
             "id": "demo",
-            "label": "Free demo",
-            "note": "Coming with Steam Next Fest in February",
+            "label": {
+              "en": "Free demo",
+              "fr": "Démo gratuite",
+              "ar": "العرض المجاني"
+            },
+            "note": {
+              "en": "Coming with Steam Next Fest in February",
+              "fr": "Arrive avec le Steam Next Fest en février",
+              "ar": "قادم مع Steam Next Fest في فبراير"
+            },
             "minLevel": 0,
             "url": "https://store.steampowered.com/app/5014440/"
           },
           {
             "id": "build",
-            "label": "Build 0.1 (Patreon)",
-            "note": "Explorer ($5) or Companion ($10)",
+            "label": {
+              "en": "Build 0.1 (Patreon)",
+              "fr": "Build 0.1 (Patreon)",
+              "ar": "النسخة 0.1 (Patreon)"
+            },
+            "note": {
+              "en": "Explorer ($5) or Companion ($10)",
+              "fr": "Explorer (5 $) ou Companion (10 $)",
+              "ar": "Explorer (5$) أو Companion (10$)"
+            },
             "minLevel": 2,
             "url": "https://www.patreon.com/TheLastMessage/posts/play-last-now-0-170143141",
             "joinUrl": "https://www.patreon.com/TheLastMessage/membership"
@@ -63,18 +87,65 @@
       },
       "links": [
         {
-          "label": "Patreon",
+          "label": {
+            "en": "Patreon",
+            "fr": "Patreon",
+            "ar": "Patreon"
+          },
           "url": "https://www.patreon.com/TheLastMessage/membership"
         },
         {
-          "label": "Steam",
+          "label": {
+            "en": "Steam",
+            "fr": "Steam",
+            "ar": "Steam"
+          },
           "url": "https://store.steampowered.com/app/5014440/"
         },
         {
-          "label": "Game website",
+          "label": {
+            "en": "Game website",
+            "fr": "Site du jeu",
+            "ar": "موقع اللعبة"
+          },
           "url": "https://thelastmessage-website.github.io/TheLastMessage/"
         }
-      ]
+      ],
+      "notes": {
+        "version": "Build 0.1",
+        "title": {
+          "en": "Development build, 21 September",
+          "fr": "Build de développement, 21 septembre",
+          "ar": "نسخة تطوير، 21 سبتمبر"
+        },
+        "items": [
+          {
+            "en": "Explore Makkah, its markets and its surroundings",
+            "fr": "Explore la Mecque, ses marchés et ses alentours",
+            "ar": "استكشف مكة وأسواقها وما حولها"
+          },
+          {
+            "en": "Play the first part of the main story",
+            "fr": "Joue la première partie de l’histoire principale",
+            "ar": "العب الجزء الأول من القصة الرئيسية"
+          },
+          {
+            "en": "New quests: The First Revelation and The First Secret Gathering",
+            "fr": "Nouvelles quêtes : La Première Révélation et La Première Réunion secrète",
+            "ar": "مهمات جديدة: بدء الوحي والاجتماع السري الأول"
+          },
+          {
+            "en": "Ride horses across the desert",
+            "fr": "Monte à cheval à travers le désert",
+            "ar": "اركب الخيل عبر الصحراء"
+          },
+          {
+            "en": "Talk with NPCs and buy from merchants",
+            "fr": "Parle aux habitants et achète chez les marchands",
+            "ar": "تحدّث مع السكان واشترِ من التجار"
+          }
+        ]
+      }
     },
     {
       "id": "seerah",
@@ -82,25 +153,80 @@
       "icon": "assets/icons/seerah.webp",
       "background": "assets/bg/seerah.webp",
       "access": "free",
-      "accessLabel": "Free · extra content for Patreon members",
-      "tagline": "The life of the Prophet ﷺ, event by event: places, people and sources, on a clear timeline.",
+      "accessLabel": {
+        "en": "Free · extra content for Patreon members",
+        "fr": "Gratuit · contenu bonus pour les membres Patreon",
+        "ar": "مجاني · محتوى إضافي لأعضاء Patreon"
+      },
+      "tagline": {
+        "en": "The life of the Prophet ﷺ, event by event: places, people and sources, on a clear timeline.",
+        "fr": "La vie du Prophète ﷺ, événement par événement : lieux, personnes et sources, sur une frise claire.",
+        "ar": "سيرة النبي ﷺ حدثًا بعد حدث: الأماكن والأشخاص والمصادر، على خط زمني واضح."
+      },
       "action": {
         "type": "manifest",
         "manifest": "https://raw.githubusercontent.com/TheLastMessageOff/launcher/main/downloads/seerah-windows.json",
         "exe": "seerah_timeline.exe",
-        "fallbackLabel": "Open in browser",
+        "fallbackLabel": {
+          "en": "Open in browser",
+          "fr": "Ouvrir dans le navigateur",
+          "ar": "افتح في المتصفح"
+        },
         "fallbackUrl": "https://thelastmessageoff.github.io/seerah/"
       },
       "links": [
         {
-          "label": "Web version",
+          "label": {
+            "en": "Web version",
+            "fr": "Version web",
+            "ar": "نسخة الويب"
+          },
           "url": "https://thelastmessageoff.github.io/seerah/"
         },
         {
-          "label": "Main site",
+          "label": {
+            "en": "Main site",
+            "fr": "Site principal",
+            "ar": "الموقع الرئيسي"
+          },
           "url": "https://thelastmessageoff.github.io/library/"
         }
-      ]
+      ],
+      "notes": {
+        "version": "PC",
+        "title": {
+          "en": "First PC version",
+          "fr": "Première version PC",
+          "ar": "أول نسخة للحاسوب"
+        },
+        "items": [
+          {
+            "en": "New dark and gold look, like the launcher",
+            "fr": "Nouveau style sombre et doré, comme le launcher",
+            "ar": "مظهر جديد داكن وذهبي مثل المشغّل"
+          },
+          {
+            "en": "Event pages open on a large image of the place",
+            "fr": "Les pages d’événement s’ouvrent sur une grande image du lieu",
+            "ar": "صفحات الأحداث تبدأ بصورة كبيرة للمكان"
+          },
+          {
+            "en": "Graph of the companions: tap a person to read their story",
+            "fr": "Graphe des compagnons : touche une personne pour lire son histoire",
+            "ar": "شبكة الصحابة: اضغط على شخص لقراءة سيرته"
+          },
+          {
+            "en": "Sharper images from the game",
+            "fr": "Images du jeu plus nettes",
+            "ar": "صور أوضح من اللعبة"
+          },
+          {
+            "en": "Sign in with Patreon on PC to unlock bonus content",
+            "fr": "Connexion Patreon sur PC pour débloquer le contenu bonus",
+            "ar": "الدخول عبر Patreon على الحاسوب لفتح المحتوى الإضافي"
+          }
+        ]
+      }
     },
     {
       "id": "majlis",
@@ -108,16 +234,32 @@
       "icon": "assets/icons/majlis.webp",
       "background": "assets/bg/majlis.webp",
       "access": "free",
-      "accessLabel": "Free · extra packs from Traveller ($2)",
-      "tagline": "Family games to play together: impostor, mime, who am I, true or false, Quran and Seerah quizzes. One phone is enough.",
+      "accessLabel": {
+        "en": "Free · extra packs from Traveller ($2)",
+        "fr": "Gratuit · packs bonus dès Traveller (2 $)",
+        "ar": "مجاني · حزم إضافية من Traveller (2$)"
+      },
+      "tagline": {
+        "en": "Family games to play together: impostor, mime, who am I, true or false, Quran and Seerah quizzes. One phone is enough.",
+        "fr": "Jeux en famille : imposteur, mime, qui suis-je, vrai ou faux, quiz sur le Coran et la Sîra. Un seul téléphone suffit.",
+        "ar": "ألعاب عائلية: المحتال، والتمثيل الصامت، ومن أنا؟، وصح أم خطأ، ومسابقات في القرآن والسيرة. يكفي هاتف واحد."
+      },
       "action": {
         "type": "web",
-        "label": "Play",
+        "label": {
+          "en": "Play",
+          "fr": "Jouer",
+          "ar": "العب"
+        },
         "url": "https://thelastmessageoff.github.io/majlis/"
       },
       "links": [
         {
-          "label": "Main site",
+          "label": {
+            "en": "Main site",
+            "fr": "Site principal",
+            "ar": "الموقع الرئيسي"
+          },
           "url": "https://thelastmessageoff.github.io/library/"
         }
       ]
@@ -128,18 +270,34 @@
       "icon": "assets/icons/traveller.webp",
       "background": "assets/bg/traveller.webp",
       "access": "members",
-      "accessLabel": "Test build for Companion members",
-      "tagline": "Baghdad, 241 AH. A young student of hadith travels from city to city to verify the chains of narration.",
+      "accessLabel": {
+        "en": "Test build for Companion members",
+        "fr": "Version de test pour les membres Companion",
+        "ar": "نسخة تجريبية لأعضاء Companion"
+      },
+      "tagline": {
+        "en": "Baghdad, 241 AH. A young student of hadith travels from city to city to verify the chains of narration.",
+        "fr": "Bagdad, an 241 de l’hégire. Un jeune étudiant en hadith voyage de ville en ville pour vérifier les chaînes de transmission.",
+        "ar": "بغداد، سنة 241 للهجرة. طالب حديث شاب يرحل من مدينة إلى أخرى ليتحقق من الأسانيد."
+      },
       "action": {
         "type": "manifest",
         "manifest": "",
         "exe": "the_traveller.exe",
-        "fallbackLabel": "Coming soon",
+        "fallbackLabel": {
+          "en": "Coming soon",
+          "fr": "Bientôt",
+          "ar": "قريبًا"
+        },
         "fallbackUrl": ""
       },
       "links": [
         {
-          "label": "Main site",
+          "label": {
+            "en": "Main site",
+            "fr": "Site principal",
+            "ar": "الموقع الرئيسي"
+          },
           "url": "https://thelastmessageoff.github.io/library/"
         }
       ]
@@ -148,8 +306,14 @@
   "library": [
     {
       "id": "codex-makkah",
-      "title": "The Codex of Makkah, complete edition (English)",
-      "desc": "Places, clans, daily life, the first believers, a timeline from 570 to 622 and a glossary.",
+      "title": {
+        "en": "The Codex of Makkah, complete edition (English)",
+        "fr": "The Codex of Makkah, édition complète (anglais)"
+      },
+      "desc": {
+        "en": "Places, clans, daily life, the first believers, a timeline from 570 to 622 and a glossary.",
+        "fr": "Lieux, clans, vie quotidienne, premiers croyants, frise de 570 à 622 et glossaire."
+      },
       "format": "PDF, 43 p.",
       "level": 2,
       "ready": true,
@@ -157,8 +321,14 @@
     },
     {
       "id": "codex-makkah-ar",
-      "title": "مخطوطة مكة, Arabic edition",
-      "desc": "The Codex in Arabic, same content and illustrations.",
+      "title": {
+        "en": "مخطوطة مكة, Arabic edition",
+        "fr": "مخطوطة مكة، النسخة العربية"
+      },
+      "desc": {
+        "en": "The Codex in Arabic, same content and illustrations.",
+        "fr": "Le Codex en arabe, même contenu et mêmes illustrations."
+      },
       "format": "PDF, 43 p.",
       "level": 2,
       "ready": true,
@@ -166,8 +336,14 @@
     },
     {
       "id": "hazwarah-premium",
-      "title": "Suq al-Hazwarah, the market of Makkah in 610",
-      "desc": "Topography, nearby houses, merchants and clans, from al-Azraqi and al-Fakihi, with views from the game.",
+      "title": {
+        "en": "Suq al-Hazwarah, the market of Makkah in 610",
+        "fr": "Suq al-Hazwarah, le marché de La Mecque en 610"
+      },
+      "desc": {
+        "en": "Topography, nearby houses, merchants and clans, from al-Azraqi and al-Fakihi, with views from the game.",
+        "fr": "Topographie, maisons voisines, marchands et clans, d'après al-Azraqi et al-Fakihi, avec les vues du jeu."
+      },
       "format": "PDF, 10 p.",
       "level": 3,
       "ready": true,
@@ -175,8 +351,14 @@
     },
     {
       "id": "map-makkah-610",
-      "title": "Map of Makkah in 610",
-      "desc": "The valley, the Kaaba, Safa and Marwa, the houses and mountains, numbered.",
+      "title": {
+        "en": "Map of Makkah in 610",
+        "fr": "Carte de La Mecque en 610"
+      },
+      "desc": {
+        "en": "The valley, the Kaaba, Safa and Marwa, the houses and mountains, numbered.",
+        "fr": "La vallée, la Kaaba, Safâ et Marwa, les maisons et les montagnes, numérotées."
+      },
       "format": "PDF, A3",
       "level": 1,
       "ready": false,
@@ -184,8 +366,14 @@
     },
     {
       "id": "wallpapers-makkah",
-      "title": "Game wallpapers",
-      "desc": "17 4K wallpapers for desktop and 6 for phone, from The Last Message: the souk, the house, the camp, the night.",
+      "title": {
+        "en": "Game wallpapers",
+        "fr": "Fonds d'écran du jeu"
+      },
+      "desc": {
+        "en": "17 4K wallpapers for desktop and 6 for phone, from The Last Message: the souk, the house, the camp, the night.",
+        "fr": "17 fonds d'écran 4K pour ordinateur et 6 pour téléphone, tirés de The Last Message : le souk, la maison, le campement, la nuit."
+      },
       "format": "ZIP, 4K",
       "level": 1,
       "ready": true,
@@ -193,8 +381,14 @@
     },
     {
       "id": "tree-prophet",
-      "title": "Family tree of the Prophet ﷺ",
-      "desc": "From ʿAdnan to his grandchildren, with his wives and ties by marriage.",
+      "title": {
+        "en": "Family tree of the Prophet ﷺ",
+        "fr": "Arbre généalogique du Prophète ﷺ"
+      },
+      "desc": {
+        "en": "From ʿAdnan to his grandchildren, with his wives and ties by marriage.",
+        "fr": "De ʿAdnân à ses petits-enfants, avec les épouses et les liens d'alliance."
+      },
       "format": "PDF, A2",
       "level": 2,
       "ready": false,
@@ -202,8 +396,14 @@
     },
     {
       "id": "tree-quraysh",
-      "title": "The clans of Quraysh",
-      "desc": "The eleven clans, their chiefs and their role in Makkah.",
+      "title": {
+        "en": "The clans of Quraysh",
+        "fr": "Les clans de Quraysh"
+      },
+      "desc": {
+        "en": "The eleven clans, their chiefs and their role in Makkah.",
+        "fr": "Les onze clans, leurs chefs et leur rôle à La Mecque."
+      },
       "format": "PDF, A2",
       "level": 2,
       "ready": false,
@@ -211,8 +411,14 @@
     },
     {
       "id": "poster-timeline",
-      "title": "Poster: the Seerah on one timeline",
-      "desc": "From birth to passing, to print large.",
+      "title": {
+        "en": "Poster: the Seerah on one timeline",
+        "fr": "Affiche : la Sîra en une frise"
+      },
+      "desc": {
+        "en": "From birth to passing, to print large.",
+        "fr": "De la naissance au décès, à imprimer en grand."
+      },
       "format": "PDF, A2",
       "level": 2,
       "ready": false,
@@ -220,8 +426,14 @@
     },
     {
       "id": "traveller-preview",
-      "title": "The Traveller, test build",
-      "desc": "Play before everyone else and share your feedback.",
+      "title": {
+        "en": "The Traveller, test build",
+        "fr": "The Traveller, version de test"
+      },
+      "desc": {
+        "en": "Play before everyone else and share your feedback.",
+        "fr": "Joue avant tout le monde et donne ton avis."
+      },
       "format": "Android, PC",
       "level": 3,
       "ready": false,
