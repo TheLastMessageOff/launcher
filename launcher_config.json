@@ -1,14 +1,35 @@
 {
-  "launcherVersion": "0.2.0",
+  "launcherVersion": "0.3.0",
   "launcherRepo": "TheLastMessageOff/launcher",
   "serverUrl": "https://seerah-patreon-api.onrender.com",
   "newsUrl": "https://seerah-patreon-api.onrender.com/v1/devlogs?limit=8",
   "mainSite": "https://thelastmessageoff.github.io/library/",
   "socials": [
-    { "id": "tiktok", "label": "TikTok", "url": "" },
-    { "id": "youtube", "label": "YouTube", "url": "https://www.youtube.com/@thelastmessageofficial" },
-    { "id": "discord", "label": "Discord", "url": "" },
-    { "id": "patreon", "label": "Patreon", "url": "https://www.patreon.com/TheLastMessage" }
+    {
+      "id": "tiktok",
+      "label": "TikTok",
+      "url": "https://www.tiktok.com/@thelastmessageofficial"
+    },
+    {
+      "id": "youtube",
+      "label": "YouTube",
+      "url": "https://www.youtube.com/@thelastmessageofficial"
+    },
+    {
+      "id": "discord",
+      "label": "Discord",
+      "url": "https://discord.gg/J5Bp77Zwpu"
+    },
+    {
+      "id": "patreon",
+      "label": "Patreon",
+      "url": "https://www.patreon.com/TheLastMessage"
+    },
+    {
+      "id": "steam",
+      "label": "Steam",
+      "url": "https://store.steampowered.com/app/5014440/"
+    }
   ],
   "projects": [
     {
@@ -41,10 +62,18 @@
         ]
       },
       "links": [
-        { "label": "Patreon", "url": "https://www.patreon.com/TheLastMessage/membership" },
-        { "label": "Steam", "url": "https://store.steampowered.com/app/5014440/" },
-        { "label": "Game website", "url": "https://thelastmessage-website.github.io/TheLastMessage/" },
-        { "label": "Main site", "url": "https://thelastmessageoff.github.io/library/" }
+        {
+          "label": "Patreon",
+          "url": "https://www.patreon.com/TheLastMessage/membership"
+        },
+        {
+          "label": "Steam",
+          "url": "https://store.steampowered.com/app/5014440/"
+        },
+        {
+          "label": "Game website",
+          "url": "https://thelastmessage-website.github.io/TheLastMessage/"
+        }
       ]
     },
     {
@@ -63,8 +92,14 @@
         "fallbackUrl": "https://thelastmessageoff.github.io/seerah/"
       },
       "links": [
-        { "label": "Web version", "url": "https://thelastmessageoff.github.io/seerah/" },
-        { "label": "Main site", "url": "https://thelastmessageoff.github.io/library/" }
+        {
+          "label": "Web version",
+          "url": "https://thelastmessageoff.github.io/seerah/"
+        },
+        {
+          "label": "Main site",
+          "url": "https://thelastmessageoff.github.io/library/"
+        }
       ]
     },
     {
@@ -75,9 +110,16 @@
       "access": "free",
       "accessLabel": "Free · extra packs from Traveller ($2)",
       "tagline": "Family games to play together: impostor, mime, who am I, true or false, Quran and Seerah quizzes. One phone is enough.",
-      "action": { "type": "web", "label": "Play", "url": "https://thelastmessageoff.github.io/majlis/" },
+      "action": {
+        "type": "web",
+        "label": "Play",
+        "url": "https://thelastmessageoff.github.io/majlis/"
+      },
       "links": [
-        { "label": "Main site", "url": "https://thelastmessageoff.github.io/library/" }
+        {
+          "label": "Main site",
+          "url": "https://thelastmessageoff.github.io/library/"
+        }
       ]
     },
     {
@@ -96,8 +138,94 @@
         "fallbackUrl": ""
       },
       "links": [
-        { "label": "Main site", "url": "https://thelastmessageoff.github.io/library/" }
+        {
+          "label": "Main site",
+          "url": "https://thelastmessageoff.github.io/library/"
+        }
       ]
+    }
+  ],
+  "library": [
+    {
+      "id": "codex-makkah",
+      "title": "The Codex of Makkah, complete edition (English)",
+      "desc": "Places, clans, daily life, the first believers, a timeline from 570 to 622 and a glossary.",
+      "format": "PDF, 43 p.",
+      "level": 2,
+      "ready": true,
+      "image": "https://thelastmessageoff.github.io/library/img/l_codex.webp"
+    },
+    {
+      "id": "codex-makkah-ar",
+      "title": "مخطوطة مكة, Arabic edition",
+      "desc": "The Codex in Arabic, same content and illustrations.",
+      "format": "PDF, 43 p.",
+      "level": 2,
+      "ready": true,
+      "image": "https://thelastmessageoff.github.io/library/img/l_codex_ar.webp"
+    },
+    {
+      "id": "hazwarah-premium",
+      "title": "Suq al-Hazwarah, the market of Makkah in 610",
+      "desc": "Topography, nearby houses, merchants and clans, from al-Azraqi and al-Fakihi, with views from the game.",
+      "format": "PDF, 10 p.",
+      "level": 3,
+      "ready": true,
+      "image": "https://thelastmessageoff.github.io/library/img/l_hazwarah.webp"
+    },
+    {
+      "id": "map-makkah-610",
+      "title": "Map of Makkah in 610",
+      "desc": "The valley, the Kaaba, Safa and Marwa, the houses and mountains, numbered.",
+      "format": "PDF, A3",
+      "level": 1,
+      "ready": false,
+      "image": "https://thelastmessageoff.github.io/library/img/l_map.webp"
+    },
+    {
+      "id": "wallpapers-makkah",
+      "title": "Game wallpapers",
+      "desc": "17 4K wallpapers for desktop and 6 for phone, from The Last Message: the souk, the house, the camp, the night.",
+      "format": "ZIP, 4K",
+      "level": 1,
+      "ready": true,
+      "image": "https://thelastmessageoff.github.io/library/img/l_wall.webp"
+    },
+    {
+      "id": "tree-prophet",
+      "title": "Family tree of the Prophet ﷺ",
+      "desc": "From ʿAdnan to his grandchildren, with his wives and ties by marriage.",
+      "format": "PDF, A2",
+      "level": 2,
+      "ready": false,
+      "image": "https://thelastmessageoff.github.io/library/img/madinah_oasis.webp"
+    },
+    {
+      "id": "tree-quraysh",
+      "title": "The clans of Quraysh",
+      "desc": "The eleven clans, their chiefs and their role in Makkah.",
+      "format": "PDF, A2",
+      "level": 2,
+      "ready": false,
+      "image": "https://thelastmessageoff.github.io/library/img/l_route.webp"
+    },
+    {
+      "id": "poster-timeline",
+      "title": "Poster: the Seerah on one timeline",
+      "desc": "From birth to passing, to print large.",
+      "format": "PDF, A2",
+      "level": 2,
+      "ready": false,
+      "image": "https://thelastmessageoff.github.io/library/img/l_poster.webp"
+    },
+    {
+      "id": "traveller-preview",
+      "title": "The Traveller, test build",
+      "desc": "Play before everyone else and share your feedback.",
+      "format": "Android, PC",
+      "level": 3,
+      "ready": false,
+      "image": "https://thelastmessageoff.github.io/library/img/l_trav.webp"
     }
   ]
 }
