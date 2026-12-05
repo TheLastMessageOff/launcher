@@ -1,0 +1,103 @@
+{
+  "launcherVersion": "0.2.0",
+  "launcherRepo": "TheLastMessageOff/launcher",
+  "serverUrl": "https://seerah-patreon-api.onrender.com",
+  "newsUrl": "https://seerah-patreon-api.onrender.com/v1/devlogs?limit=8",
+  "mainSite": "https://thelastmessageoff.github.io/library/",
+  "socials": [
+    { "id": "tiktok", "label": "TikTok", "url": "" },
+    { "id": "youtube", "label": "YouTube", "url": "https://www.youtube.com/@thelastmessageofficial" },
+    { "id": "discord", "label": "Discord", "url": "" },
+    { "id": "patreon", "label": "Patreon", "url": "https://www.patreon.com/TheLastMessage" }
+  ],
+  "projects": [
+    {
+      "id": "tlm",
+      "name": "The Last Message",
+      "logo": "assets/icons/logo_text_gold.png",
+      "icon": "assets/icons/tlm.webp",
+      "background": "assets/bg/tlm.jpg",
+      "access": "members",
+      "accessLabel": "Build 0.1 for Explorer and Companion members",
+      "tagline": "Open-world RPG in 7th-century Makkah. Explore the city, ride across the desert and live the first days of Islam.",
+      "action": {
+        "type": "editions",
+        "editions": [
+          {
+            "id": "demo",
+            "label": "Free demo",
+            "note": "Coming with Steam Next Fest in February",
+            "minLevel": 0,
+            "url": "https://store.steampowered.com/app/5014440/"
+          },
+          {
+            "id": "build",
+            "label": "Build 0.1 (Patreon)",
+            "note": "Explorer ($5) or Companion ($10)",
+            "minLevel": 2,
+            "url": "https://www.patreon.com/TheLastMessage/posts/play-last-now-0-170143141",
+            "joinUrl": "https://www.patreon.com/TheLastMessage/membership"
+          }
+        ]
+      },
+      "links": [
+        { "label": "Patreon", "url": "https://www.patreon.com/TheLastMessage/membership" },
+        { "label": "Steam", "url": "https://store.steampowered.com/app/5014440/" },
+        { "label": "Game website", "url": "https://thelastmessage-website.github.io/TheLastMessage/" },
+        { "label": "Main site", "url": "https://thelastmessageoff.github.io/library/" }
+      ]
+    },
+    {
+      "id": "seerah",
+      "name": "Seerah Timeline",
+      "icon": "assets/icons/seerah.webp",
+      "background": "assets/bg/seerah.webp",
+      "access": "free",
+      "accessLabel": "Free · extra content for Patreon members",
+      "tagline": "The life of the Prophet ﷺ, event by event: places, people and sources, on a clear timeline.",
+      "action": {
+        "type": "manifest",
+        "manifest": "https://raw.githubusercontent.com/TheLastMessageOff/launcher/main/downloads/seerah-windows.json",
+        "exe": "seerah_timeline.exe",
+        "fallbackLabel": "Open in browser",
+        "fallbackUrl": "https://thelastmessageoff.github.io/seerah/"
+      },
+      "links": [
+        { "label": "Web version", "url": "https://thelastmessageoff.github.io/seerah/" },
+        { "label": "Main site", "url": "https://thelastmessageoff.github.io/library/" }
+      ]
+    },
+    {
+      "id": "majlis",
+      "name": "Majlis",
+      "icon": "assets/icons/majlis.webp",
+      "background": "assets/bg/majlis.webp",
+      "access": "free",
+      "accessLabel": "Free · extra packs from Traveller ($2)",
+      "tagline": "Family games to play together: impostor, mime, who am I, true or false, Quran and Seerah quizzes. One phone is enough.",
+      "action": { "type": "web", "label": "Play", "url": "https://thelastmessageoff.github.io/majlis/" },
+      "links": [
+        { "label": "Main site", "url": "https://thelastmessageoff.github.io/library/" }
+      ]
+    },
+    {
+      "id": "traveller",
+      "name": "The Traveller",
+      "icon": "assets/icons/traveller.webp",
+      "background": "assets/bg/traveller.webp",
+      "access": "members",
+      "accessLabel": "Test build for Companion members",
+      "tagline": "Baghdad, 241 AH. A young student of hadith travels from city to city to verify the chains of narration.",
+      "action": {
+        "type": "manifest",
+        "manifest": "",
+        "exe": "the_traveller.exe",
+        "fallbackLabel": "Coming soon",
+        "fallbackUrl": ""
+      },
+      "links": [
+        { "label": "Main site", "url": "https://thelastmessageoff.github.io/library/" }
+      ]
+    }
+  ]
+}
