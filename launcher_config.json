@@ -1,5 +1,5 @@
 {
-  "launcherVersion": "0.8.1",
+  "launcherVersion": "0.8.2",
   "launcherRepo": "TheLastMessageOff/launcher",
   "serverUrl": "https://seerah-patreon-api.onrender.com",
   "newsUrl": "https://seerah-patreon-api.onrender.com/v1/devlogs?limit=8",
@@ -229,20 +229,58 @@
       }
     },
     {
+      "id": "islamic_library",
+      "name": "Islamic Library",
+      "icon": "assets/icons/islamic_library.webp",
+      "background": "assets/bg/islamic_library.webp",
+      "access": "free",
+      "accessLabel": {
+        "en": "Free",
+        "fr": "Gratuit",
+        "ar": "مجاني"
+      },
+      "tagline": {
+        "en": "The Quran (Hafs and Warsh), Bukhari, Muslim, the Sunan and 30+ classical works, readable offline.",
+        "fr": "Le Coran (Hafs et Warsh), Bukhari, Muslim, les Sunan et plus de 30 ouvrages classiques, lisibles hors ligne.",
+        "ar": "القرآن الكريم (حفص وورش) والبخاري ومسلم والسنن وأكثر من 30 كتابًا، للقراءة دون اتصال."
+      },
+      "action": {
+        "type": "manifest",
+        "manifest": "https://raw.githubusercontent.com/TheLastMessageOff/launcher/main/downloads/islamic-library-windows.json",
+        "exe": "islamic_library_v2.exe",
+        "fallbackLabel": {
+          "en": "Open in browser",
+          "fr": "Ouvrir dans le navigateur",
+          "ar": "افتح في المتصفح"
+        },
+        "fallbackUrl": "https://thelastmessageoff.github.io/islamic-library/"
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Web version",
+            "fr": "Version web",
+            "ar": "نسخة الويب"
+          },
+          "url": "https://thelastmessageoff.github.io/islamic-library/"
+        }
+      ]
+    },
+    {
       "id": "majlis",
       "name": "Majlis",
       "icon": "assets/icons/majlis.webp",
       "background": "assets/bg/majlis.webp",
       "access": "free",
       "accessLabel": {
-        "en": "Free · extra packs from Traveller ($2)",
-        "fr": "Gratuit · packs bonus dès Traveller (2 $)",
-        "ar": "مجاني · حزم إضافية من Traveller (2$)"
+        "en": "Free · Premium from Traveller ($2)",
+        "fr": "Gratuit · Premium dès Traveller (2 $)",
+        "ar": "مجاني · المميز من Traveller (2$)"
       },
       "tagline": {
-        "en": "Family games to play together: impostor, mime, who am I, true or false, Quran and Seerah quizzes. One phone is enough.",
-        "fr": "Jeux en famille : imposteur, mime, qui suis-je, vrai ou faux, quiz sur le Coran et la Sîra. Un seul téléphone suffit.",
-        "ar": "ألعاب عائلية: المحتال، والتمثيل الصامت، ومن أنا؟، وصح أم خطأ، ومسابقات في القرآن والسيرة. يكفي هاتف واحد."
+        "en": "Islamic family games: impostor, mime, who am I, Quran games, quiz night and 30 days of Ramadan. On PC or on one phone for the whole family.",
+        "fr": "Jeux islamiques en famille : imposteur, mime, qui suis-je, jeux du Coran, soirée quiz et 30 jours de Ramadan. Sur PC ou sur un seul téléphone pour toute la famille.",
+        "ar": "ألعاب إسلامية للعائلة: المحتال، والتمثيل الصامت، ومن أنا؟، وألعاب القرآن، وليلة المسابقات، و30 يومًا من رمضان. على الكمبيوتر أو على هاتف واحد للعائلة كلها."
       },
       "action": {
         "type": "web",
@@ -251,7 +289,8 @@
           "fr": "Jouer",
           "ar": "العب"
         },
-        "url": "https://thelastmessageoff.github.io/majlis/"
+        "url": "https://thelastmessageoff.github.io/majlis/",
+        "appWindow": true
       },
       "links": [
         {
@@ -352,7 +391,7 @@
       "level": 0,
       "ready": true,
       "project": "majlis",
-      "format": "Web · mobile",
+      "format": "PC · mobile · web",
       "image": "assets/bg/majlis.webp",
       "title": {
         "en": "Majlis",
@@ -363,6 +402,25 @@
         "en": "Family games to play together on one phone: impostor, mime, quizzes on the Quran and the Seerah.",
         "fr": "Jeux en famille sur un seul téléphone : imposteur, mime, quiz sur le Coran et la Sîra.",
         "ar": "ألعاب عائلية على هاتف واحد: المحتال، والتمثيل الصامت، ومسابقات في القرآن والسيرة."
+      }
+    },
+    {
+      "id": "islamic-library-app",
+      "cat": "app",
+      "level": 0,
+      "ready": true,
+      "project": "islamic_library",
+      "format": "PC · web",
+      "image": "assets/bg/islamic_library.webp",
+      "title": {
+        "en": "Islamic Library",
+        "fr": "Islamic Library",
+        "ar": "المكتبة الإسلامية"
+      },
+      "desc": {
+        "en": "Quran, hadith collections and classical works, free and offline.",
+        "fr": "Coran, recueils de hadiths et ouvrages classiques, gratuit et hors ligne.",
+        "ar": "القرآن وكتب الحديث والمتون، مجانًا ودون اتصال."
       }
     },
     {
