@@ -1,5 +1,5 @@
 {
-  "launcherVersion": "0.8.0",
+  "launcherVersion": "0.8.1",
   "launcherRepo": "TheLastMessageOff/launcher",
   "serverUrl": "https://seerah-patreon-api.onrender.com",
   "newsUrl": "https://seerah-patreon-api.onrender.com/v1/devlogs?limit=8",
@@ -328,6 +328,44 @@
       }
     },
     {
+      "id": "seerah-app",
+      "cat": "app",
+      "level": 0,
+      "ready": true,
+      "project": "seerah",
+      "format": "PC · Windows",
+      "image": "assets/bg/seerah.webp",
+      "title": {
+        "en": "Seerah Timeline",
+        "fr": "Seerah Timeline",
+        "ar": "Seerah Timeline"
+      },
+      "desc": {
+        "en": "The life of the Prophet ﷺ event by event, on a clear timeline. Installs from the launcher.",
+        "fr": "La vie du Prophète ﷺ événement par événement, sur une frise claire. S’installe depuis le launcher.",
+        "ar": "سيرة النبي ﷺ حدثًا بعد حدث على خط زمني واضح. تُثبَّت من المشغّل."
+      }
+    },
+    {
+      "id": "majlis-app",
+      "cat": "app",
+      "level": 0,
+      "ready": true,
+      "project": "majlis",
+      "format": "Web · mobile",
+      "image": "assets/bg/majlis.webp",
+      "title": {
+        "en": "Majlis",
+        "fr": "Majlis",
+        "ar": "Majlis"
+      },
+      "desc": {
+        "en": "Family games to play together on one phone: impostor, mime, quizzes on the Quran and the Seerah.",
+        "fr": "Jeux en famille sur un seul téléphone : imposteur, mime, quiz sur le Coran et la Sîra.",
+        "ar": "ألعاب عائلية على هاتف واحد: المحتال، والتمثيل الصامت، ومسابقات في القرآن والسيرة."
+      }
+    },
+    {
       "id": "codex-makkah",
       "title": {
         "en": "The Codex of Makkah, complete edition (English)",
@@ -469,7 +507,7 @@
       "level": 3,
       "ready": false,
       "image": "https://thelastmessageoff.github.io/library/img/l_trav.webp",
-      "cat": "early"
+      "cat": "app"
     }
   ],
   "tiers": [
