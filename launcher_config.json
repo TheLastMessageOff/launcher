@@ -1,5 +1,5 @@
 {
-  "launcherVersion": "0.6.0",
+  "launcherVersion": "0.7.0",
   "launcherRepo": "TheLastMessageOff/launcher",
   "serverUrl": "https://seerah-patreon-api.onrender.com",
   "newsUrl": "https://seerah-patreon-api.onrender.com/v1/devlogs?limit=8",
@@ -60,9 +60,9 @@
               "ar": "العرض المجاني"
             },
             "note": {
-              "en": "Coming with Steam Next Fest in February",
-              "fr": "Arrive avec le Steam Next Fest en février",
-              "ar": "قادم مع Steam Next Fest في فبراير"
+              "en": "Coming in Ramadan 2027",
+              "fr": "Arrive pendant le Ramadan 2027",
+              "ar": "قادم في رمضان 2027"
             },
             "minLevel": 0,
             "url": "https://store.steampowered.com/app/5014440/"
@@ -438,6 +438,41 @@
       "level": 3,
       "ready": false,
       "image": "https://thelastmessageoff.github.io/library/img/l_trav.webp"
+    }
+  ],
+  "tiers": [
+    {
+      "name": "Traveller",
+      "price": "$2",
+      "level": 1,
+      "url": "https://www.patreon.com/TheLastMessage/membership",
+      "perks": {
+        "en": "Majlis bonus packs, wallpapers, devlogs",
+        "fr": "Packs bonus Majlis, fonds d’écran, devlogs",
+        "ar": "حزم Majlis الإضافية، خلفيات، يوميات التطوير"
+      }
+    },
+    {
+      "name": "Explorer",
+      "price": "$5",
+      "level": 2,
+      "url": "https://www.patreon.com/TheLastMessage/membership",
+      "perks": {
+        "en": "Everything in Traveller + the books, maps and Build 0.1",
+        "fr": "Tout Traveller + les livres, les cartes et la Build 0.1",
+        "ar": "كل ما في Traveller + الكتب والخرائط والنسخة 0.1"
+      }
+    },
+    {
+      "name": "Companion",
+      "price": "$10",
+      "level": 3,
+      "url": "https://www.patreon.com/TheLastMessage/membership",
+      "perks": {
+        "en": "Everything + test builds (The Traveller) and your name in the credits",
+        "fr": "Tout + les builds de test (The Traveller) et ton nom au générique",
+        "ar": "كل شيء + النسخ التجريبية (The Traveller) واسمك في الشارة"
+      }
     }
   ]
 }
