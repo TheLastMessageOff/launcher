@@ -1,5 +1,5 @@
 {
-  "launcherVersion": "0.7.0",
+  "launcherVersion": "0.8.0",
   "launcherRepo": "TheLastMessageOff/launcher",
   "serverUrl": "https://seerah-patreon-api.onrender.com",
   "newsUrl": "https://seerah-patreon-api.onrender.com/v1/devlogs?limit=8",
@@ -37,7 +37,7 @@
       "name": "The Last Message",
       "logo": "assets/icons/logo_text_gold.png",
       "icon": "assets/icons/tlm.webp",
-      "background": "assets/bg/tlm.jpg",
+      "background": "assets/bg/tlm.webp",
       "access": "members",
       "accessLabel": {
         "en": "Build 0.1 for Explorer and Companion members",
@@ -300,10 +300,33 @@
           },
           "url": "https://thelastmessageoff.github.io/library/"
         }
+      ],
+      "iconAlign": [
+        0.55,
+        0.1
       ]
     }
   ],
   "library": [
+    {
+      "id": "tlm-build",
+      "cat": "game",
+      "level": 2,
+      "ready": true,
+      "format": "PC · Windows · ~7 GB",
+      "image": "https://thelastmessageoff.github.io/library/img/hero.jpg",
+      "url": "https://www.patreon.com/TheLastMessage/posts/play-last-now-0-170143141",
+      "title": {
+        "en": "The Last Message — Build 0.1",
+        "fr": "The Last Message — Build 0.1",
+        "ar": "The Last Message — النسخة 0.1"
+      },
+      "desc": {
+        "en": "The first playable build: explore Makkah, ride horses and play the first quests of the main story.",
+        "fr": "La première build jouable : explore la Mecque, monte à cheval et joue les premières quêtes de l’histoire.",
+        "ar": "أول نسخة قابلة للعب: استكشف مكة واركب الخيل والعب أولى مهمات القصة."
+      }
+    },
     {
       "id": "codex-makkah",
       "title": {
@@ -317,7 +340,8 @@
       "format": "PDF, 43 p.",
       "level": 2,
       "ready": true,
-      "image": "https://thelastmessageoff.github.io/library/img/l_codex.webp"
+      "image": "https://thelastmessageoff.github.io/library/img/l_codex.webp",
+      "cat": "book"
     },
     {
       "id": "codex-makkah-ar",
@@ -332,7 +356,8 @@
       "format": "PDF, 43 p.",
       "level": 2,
       "ready": true,
-      "image": "https://thelastmessageoff.github.io/library/img/l_codex_ar.webp"
+      "image": "https://thelastmessageoff.github.io/library/img/l_codex_ar.webp",
+      "cat": "book"
     },
     {
       "id": "hazwarah-premium",
@@ -347,7 +372,8 @@
       "format": "PDF, 10 p.",
       "level": 3,
       "ready": true,
-      "image": "https://thelastmessageoff.github.io/library/img/l_hazwarah.webp"
+      "image": "https://thelastmessageoff.github.io/library/img/l_hazwarah.webp",
+      "cat": "book"
     },
     {
       "id": "map-makkah-610",
@@ -362,7 +388,8 @@
       "format": "PDF, A3",
       "level": 1,
       "ready": false,
-      "image": "https://thelastmessageoff.github.io/library/img/l_map.webp"
+      "image": "https://thelastmessageoff.github.io/library/img/l_map.webp",
+      "cat": "map"
     },
     {
       "id": "wallpapers-makkah",
@@ -377,7 +404,8 @@
       "format": "ZIP, 4K",
       "level": 1,
       "ready": true,
-      "image": "https://thelastmessageoff.github.io/library/img/l_wall.webp"
+      "image": "https://thelastmessageoff.github.io/library/img/l_wall.webp",
+      "cat": "art"
     },
     {
       "id": "tree-prophet",
@@ -392,7 +420,8 @@
       "format": "PDF, A2",
       "level": 2,
       "ready": false,
-      "image": "https://thelastmessageoff.github.io/library/img/madinah_oasis.webp"
+      "image": "https://thelastmessageoff.github.io/library/img/madinah_oasis.webp",
+      "cat": "tree"
     },
     {
       "id": "tree-quraysh",
@@ -407,7 +436,8 @@
       "format": "PDF, A2",
       "level": 2,
       "ready": false,
-      "image": "https://thelastmessageoff.github.io/library/img/l_route.webp"
+      "image": "https://thelastmessageoff.github.io/library/img/l_route.webp",
+      "cat": "tree"
     },
     {
       "id": "poster-timeline",
@@ -422,7 +452,8 @@
       "format": "PDF, A2",
       "level": 2,
       "ready": false,
-      "image": "https://thelastmessageoff.github.io/library/img/l_poster.webp"
+      "image": "https://thelastmessageoff.github.io/library/img/l_poster.webp",
+      "cat": "art"
     },
     {
       "id": "traveller-preview",
@@ -437,7 +468,8 @@
       "format": "Android, PC",
       "level": 3,
       "ready": false,
-      "image": "https://thelastmessageoff.github.io/library/img/l_trav.webp"
+      "image": "https://thelastmessageoff.github.io/library/img/l_trav.webp",
+      "cat": "early"
     }
   ],
   "tiers": [
