@@ -513,10 +513,10 @@
         "en": "From ʿAdnan to his grandchildren, with his wives and ties by marriage.",
         "fr": "De ʿAdnân à ses petits-enfants, avec les épouses et les liens d'alliance."
       },
-      "format": "PDF, A2",
+      "format": "PDF · FR, EN, AR",
       "level": 2,
-      "ready": false,
-      "image": "https://thelastmessageoff.github.io/library/img/madinah_oasis.webp",
+      "ready": true,
+      "image": "https://thelastmessageoff.github.io/library/img/l_tree.webp",
       "cat": "tree"
     },
     {
