@@ -1,5 +1,5 @@
 {
-  "launcherVersion": "0.8.2",
+  "launcherVersion": "1.0.0",
   "launcherRepo": "TheLastMessageOff/launcher",
   "serverUrl": "https://seerah-patreon-api.onrender.com",
   "newsUrl": "https://seerah-patreon-api.onrender.com/v1/devlogs?limit=8",
